@@ -41,7 +41,7 @@ def main():
         print('Nothing provided to pass to GenAI. Pass in a quote delimited string. eg\n uv run main.py "Why is Python so enamoured with indents?"')
         sys.exit(1)
     else:
-        model="gemini-2.0-flash-001"        
+        model="gemini-2.5-flash-001"        
 
         user_prompt = sys.argv[1]
         
